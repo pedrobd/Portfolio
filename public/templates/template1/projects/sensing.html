@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENSING INTERFACES | SYNTYX Projects</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Space+Grotesk:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="loading project-page">
+
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+    <div class="noise"></div>
+
+    <nav class="nav">
+        <div class="nav-logo"><a href="../index.html" style="text-decoration: none; color: inherit;">SYNTYX</a></div>
+        <div class="nav-links">
+            <a href="../index.html#work" class="nav-link">WORK</a>
+            <a href="../index.html#studio" class="nav-link">STUDIO</a>
+            <a href="mailto:hello@syntyx.io" class="nav-link contact-btn">HELLO</a>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu">
+        <div class="mobile-menu-links">
+            <a href="../index.html#work" class="mobile-link">WORK</a>
+            <a href="../index.html#studio" class="mobile-link">STUDIO</a>
+            <a href="mailto:hello@syntyx.io" class="mobile-link">HELLO</a>
+        </div>
+    </div>
+
+    <main>
+        <header class="project-hero">
+            <div class="project-hero-bg">
+                <img src="../assets/sensing.png" alt="SENSING Hero">
+            </div>
+            <div class="project-hero-content">
+                <h1 class="project-title" data-scroll data-scroll-speed="2">SENSING</h1>
+                <p class="project-subtitle">Tactile Digital Investigation</p>
+            </div>
+        </header>
+
+        <section class="project-details">
+            <div class="details-grid">
+                <div class="details-text">
+                    <span class="label">OVERVIEW</span>
+                    <p>What does it mean to connect through touch with something that is not present in the physical
+                        world? We investigate how feedback from digital systems can broaden the definition of tactile
+                        and bring more natural unpredictability into the virtual.</p>
+                </div>
+                <div class="details-meta">
+                    <div class="meta-item">
+                        <span class="label">YEAR</span>
+                        <span>2024</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="label">ROLE</span>
+                        <span>UI/UX Research</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="label">TECH</span>
+                        <span>Haptic Engine, WebGL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-gallery">
+            <div class="gallery-item large" data-scroll data-scroll-speed="0.5">
+                <img src="../assets/sensing_detail_1.png" alt="SENSING Detail 1">
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-scroll data-scroll-speed="1">
+                    <!-- Placeholder for image generation fail -->
+                    <div class="image-placeholder accent"
+                        style="height: 100%; min-height: 400px; display: flex; align-items: center; justify-content: center; background: #111;">
+                        <span class="label" style="opacity: 0.3;">MACRO_TEXTURE_STUDY</span>
+                    </div>
+                </div>
+                <div class="gallery-item tech-spec" data-scroll data-scroll-speed="1.5">
+                    <div class="spec-content">
+                        <h3>INVESTIGATION</h3>
+                        <ul>
+                            <li>Neural Haptic Feedback</li>
+                            <li>Fluid Simulation Interfaces</li>
+                            <li>Unpredictable Materiality</li>
+                            <li>Virtual Resistance Labs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-bottom">
+                <a href="../index.html" class="back-link">← BACK TO WORK</a>
+                <span>©2025 SYNTYX</span>
+            </div>
+        </footer>
+    </main>
+
+    <div class="contact-modal">
+        <button class="modal-close" aria-label="Close Modal">
+            <span></span>
+            <span></span>
+        </button>
+        <div class="modal-content">
+            <h2 class="modal-title">START A CONVERSATION</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">NAME</label>
+                    <input type="text" id="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">MESSAGE</label>
+                    <textarea id="message" rows="5" required placeholder="Tell us about your project"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">SEND MESSAGE <span class="arrow">→</span></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

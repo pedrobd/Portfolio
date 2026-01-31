@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | AURA AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="loading">
+
+    <div class="custom-cursor"></div>
+
+    <nav class="nav">
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html"
+                    style="text-decoration: none; color: inherit;">AURA<span>AI</span></a></div>
+            <div class="nav-links">
+                <a href="index.html#solutions">Solutions</a>
+                <a href="index.html#about">Philosophy</a>
+                <a href="index.html#pricing">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <a href="#" class="btn btn-primary">Start Free Trial</a>
+            </div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <div class="mobile-links">
+            <a href="index.html#solutions">Solutions</a>
+            <a href="index.html#about">Philosophy</a>
+            <a href="index.html#pricing">Pricing</a>
+            <a href="contact.html">Contact</a>
+            <a href="#" class="btn btn-primary">Start Free Trial</a>
+        </div>
+    </div>
+
+    <main>
+        <section class="contact-page">
+            <div class="container contact-container">
+                <div class="contact-header" data-reveal="up">
+                    <span class="eyebrow">Connectivity</span>
+                    <h1>Start a <i>Human</i> Conversation.</h1>
+                    <p>Whether you're looking to elevate your customer support or just want to talk about the future of
+                        AI, we're here to listen.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info" data-reveal="up">
+                        <div class="info-item">
+                            <span class="label">General Inquiries</span>
+                            <a href="mailto:hello@aura-ai.io" class="info-link">hello@aura-ai.io</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Studio Address</span>
+                            <address>Rua da Criatividade, 128<br>4100-000 Porto, Portugal</address>
+                        </div>
+                        <div class="info-social">
+                            <a href="#"><i data-lucide="twitter"></i></a>
+                            <a href="#"><i data-lucide="instagram"></i></a>
+                            <a href="#"><i data-lucide="linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container" data-reveal="up" data-delay="0.2">
+                        <form class="aura-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" placeholder="E.g. Julianne Moore" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Work Email</label>
+                                    <input type="email" id="email" placeholder="julianne@company.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="interest">Area of Interest</label>
+                                <select id="interest">
+                                    <option value="general">General Inquiry</option>
+                                    <option value="enterprise">Enterprise Solutions</option>
+                                    <option value="partnership">Partnership</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" rows="4" placeholder="How can we help you today?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container footer-bottom">
+                <span>&copy; 2025 Aura Intelligence.</span>
+                <a href="index.html" class="back-link">&larr; Back to Home</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

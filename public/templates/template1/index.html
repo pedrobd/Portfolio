@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYNTYX | Spatial Experiences</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Space+Grotesk:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="loading">
+
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <div class="noise"></div>
+
+    <nav class="nav">
+        <div class="nav-logo">SYNTYX</div>
+        <div class="nav-links">
+            <a href="#work" class="nav-link">WORK</a>
+            <a href="#studio" class="nav-link">STUDIO</a>
+            <a href="mailto:hello@fun-and-awe.io" class="nav-link contact-btn">HELLO</a>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu">
+        <div class="mobile-menu-links">
+            <a href="#work" class="mobile-link">WORK</a>
+            <a href="#studio" class="mobile-link">STUDIO</a>
+            <a href="mailto:hello@fun-and-awe.io" class="mobile-link">HELLO</a>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="work">
+            <div class="hero-container">
+                <div class="hero-label" data-scroll data-scroll-speed="1">PROJECT_01</div>
+                <h1 class="hero-title" data-scroll data-scroll-speed="2">
+                    <span>SPATIAL</span>
+                    <span class="outline">SENSING</span>
+                </h1>
+                <div class="hero-description" data-scroll data-scroll-speed="1.5">
+                    A creative studio shaping the future of virtual and augmented realities fusing play, art, design,
+                    and storytelling.
+                </div>
+                <div class="scroll-indicator">
+                    <div class="line"></div>
+                    <span>SCROLL</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Display -->
+        <section class="project-showcase">
+            <div class="project-card">
+                <a href="projects/operator.html" class="project-image-link">
+                    <div class="project-image-container">
+                        <img src="assets/operator.png" alt="OPERATOR" class="project-image" data-scroll-speed="0.5">
+                    </div>
+                </a>
+                <div class="project-info" data-scroll data-scroll-speed="1">
+                    <h2 class="project-name">OPERATOR</h2>
+                    <p class="project-text">
+                        A spatial music production tool. Inspired by industrial design and architectural models,
+                        OPERATOR provides an intuitive experience of arranging blocks into a musical composition.
+                    </p>
+                    <a href="projects/operator.html" class="explore-link">EXPLORE OPERATOR <span
+                            class="arrow">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="project-showcase alt">
+            <div class="project-card">
+                <div class="project-info" data-scroll data-scroll-speed="1">
+                    <h2 class="project-name">SENSING INTERFACES</h2>
+                    <p class="project-text">
+                        What does it mean to connect through touch with something that is not present in the physical
+                        world? We investigate how feedback from digital systems can broaden the tactile.
+                    </p>
+                    <a href="projects/sensing.html" class="explore-link">EXPLORE SENSING <span
+                            class="arrow">→</span></a>
+                </div>
+                <a href="projects/sensing.html" class="project-image-link">
+                    <div class="project-image-container">
+                        <img src="assets/sensing.png" alt="SENSING INTERFACES" class="project-image"
+                            data-scroll-speed="0.5">
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Studio Section -->
+        <section class="studio-section" id="studio">
+            <div class="studio-bg">
+                <img src="assets/studio.png" alt="Studio Background">
+            </div>
+            <div class="studio-content" data-scroll>
+                <h3 class="studio-title">THE LENS OF DISCOVERY</h3>
+                <p class="studio-description">
+                    SYNTYX is the lens through which we see the potential of emerging digital worlds. We create
+                    stories, environments, and virtual objects that are captivating and meaningful.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="stat-num">2025</span>
+                        <span class="stat-label">FUTURE READY</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">XR</span>
+                        <span class="stat-label">PLATFORM</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <span class="label">SAY HELLO</span>
+                    <a href="mailto:hello@syntyx.io" class="email">hello@syntyx.io</a>
+                </div>
+                <div class="footer-col">
+                    <span class="label">FOLLOW</span>
+                    <div class="social-links">
+                        <a href="#" aria-label="X (Twitter)"><i data-lucide="twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>©2025 SYNTYX</span>
+                <span>SPATIAL DESIGN STUDIO</span>
+            </div>
+        </footer>
+    </main>
+
+    <div class="contact-modal">
+        <button class="modal-close" aria-label="Close Modal">
+            <span></span>
+            <span></span>
+        </button>
+        <div class="modal-content">
+            <h2 class="modal-title">START A CONVERSATION</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">NAME</label>
+                    <input type="text" id="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">MESSAGE</label>
+                    <textarea id="message" rows="5" required placeholder="Tell us about your project"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">SEND MESSAGE <span class="arrow">→</span></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
