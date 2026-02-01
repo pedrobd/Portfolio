@@ -1,0 +1,37 @@
+[
+    {
+        "title": "OpenAI Prism: O Novo Padrão de Pesquisa Técnica com GPT-5.2 'Garlic'",
+        "slug": "openai-prism-raciocinio-avancado",
+        "date": "2026-01-31",
+        "file": "2026-01-31-openai-prism-raciocinio-avancado.md",
+        "image": "/blog/images/prism_research.jpg"
+    },
+    {
+        "title": "Genie 3: O Salto na Criação de Ambientes Virtuais Iterativos e Preditivos",
+        "slug": "genie-3-criacao-de-mundos-virtuais",
+        "date": "2026-01-31",
+        "file": "2026-01-31-genie-3-criacao-de-mundos-virtuais.md",
+        "image": "/blog/images/genie3_world.jpg"
+    },
+    {
+        "title": "Desenvolvedor Autônomo: Construindo Projetos Complexos com Kimi K2.5 e Clawdbot",
+        "slug": "desenvolvedor-autonomo-kimi-e-clawdbot",
+        "date": "2026-01-31",
+        "file": "2026-01-31-desenvolvedor-autonomo-kimi-e-clawdbot.md",
+        "image": "/blog/images/kimi_agent.jpg"
+    },
+    {
+        "title": "Sinergia Técnica: Clawdbot e Moltbook na Operação de Agências de SEO",
+        "slug": "sinergia-tecnica-clawdbot-e-moltbook",
+        "date": "2026-01-31",
+        "file": "2026-01-31-sinergia-tecnica-clawdbot-e-moltbook.md",
+        "image": "/blog/images/clawdbot_code.jpg"
+    },
+    {
+        "title": "Moltbook: A Nova Era da Automação de Redes Sociais com Agentes de IA",
+        "slug": "moltbook-a-nova-era-da-automao-de-redes",
+        "date": "2026-01-31",
+        "file": "2026-01-31-moltbook-a-nova-era-da-automao-de-redes.md",
+        "image": "/blog/images/moltbook_social.jpg"
+    }
+]

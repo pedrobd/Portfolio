@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion';
-import { Layers, Zap, Palette, Wand2, Database } from 'lucide-react';
+import { Layers, Zap, Palette, Wand2, Database, Terminal } from 'lucide-react';
 
 const competenceGroups = [
     {
         category: "Design Architecture",
         icon: Palette,
         skills: [
-            { name: "UX/UI Design", level: "Senior", tools: "Figma, Adobe InDesign" },
-            { name: "Visual Design", level: "Expert", tools: "Photoshop, Adobe CC" },
+            { name: "UX/UI Design", level: "Senior", tools: "Figma, Miro, Relume" },
+            { name: "Visual Design", level: "Expert", tools: "Photoshop, Illustrator" },
             { name: "Responsive Web Design", level: "Expert", tools: "Fluid Layouts, Grid" },
             { name: "Graphic Design", level: "Expert", tools: "Branding, Typography" }
         ]
@@ -29,6 +29,15 @@ const competenceGroups = [
             { name: "Zapier", level: "Advanced", tools: "Workflow Integration" },
             { name: "Glide / Softr", level: "Prototyping", tools: "Rapid App Building" }
         ]
+    },
+    {
+        category: "Vibe Coding",
+        icon: Terminal,
+        skills: [
+            { name: "Agentic Engineering", level: "Experimental", tools: "Antigravity, Google CLI, Claude Code" },
+            { name: "Flow-based Development", level: "Expert", tools: "Natural Language, AI Orchestration" },
+            { name: "Human-AI Synergy", level: "Pioneer", tools: "Prompt Design, Systematic Iteration" }
+        ]
     }
 ];
 
@@ -46,6 +55,56 @@ const Competencies = () => {
                     to advanced technical implementation and no-code architecture.
                 </p>
             </header>
+
+            {/* About Me Section */}
+            <section className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+                <div className="lg:col-span-2 flex flex-col gap-6">
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.6, delay: 0.2 }}
+                        className="flex flex-col gap-4"
+                    >
+                        <h2 className="text-2xl font-bold text-white flex items-center gap-3">
+                            <span className="w-8 h-[1px] bg-primary"></span>
+                            The Professional Profile
+                        </h2>
+                        <p className="text-lg text-zinc-300 leading-relaxed italic">
+                            "I bridge the gap between complex engineering and human-centric design."
+                        </p>
+                        <p className="text-zinc-400 leading-relaxed">
+                            I am <span className="text-white font-bold">Pedro Trindade</span>. With over 15 years of experience in the digital industry, my career has evolved from multimedia design into strategic leadership in SEO and Project Management. Currently at <strong>Lidl Portugal</strong>, I orchestrate the synergy between technical performance and creative vision.
+                        </p>
+                        <p className="text-zinc-400 leading-relaxed">
+                            My philosophy is rooted in <strong>Vibecoding</strong>—an approach that prioritizes flow, rapid prototyping, and the "vibe" of a product without compromising on technical rigor or clean architecture.
+                        </p>
+                    </motion.div>
+                </div>
+
+                <motion.div
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.6, delay: 0.4 }}
+                    className="p-8 glass border border-white/10 flex flex-col gap-6 relative"
+                >
+                    <div className="absolute -top-4 -right-4 w-12 h-12 bg-primary/10 border border-primary/20 flex items-center justify-center">
+                        <Zap size={20} className="text-primary" />
+                    </div>
+                    <h3 className="text-sm font-mono text-primary uppercase tracking-[0.2em]">Quick_Stats</h3>
+                    <div className="flex flex-col gap-4">
+                        {[
+                            { label: 'Experience', value: '15+ Years' },
+                            { label: 'Current Role', value: 'PM & SEO @ Lidl' },
+                            { label: 'Location', value: 'Lisbon, Portugal' }
+                        ].map((stat) => (
+                            <div key={stat.label} className="flex justify-between items-center border-b border-white/5 pb-2">
+                                <span className="text-[10px] font-mono text-zinc-500 uppercase">{stat.label}</span>
+                                <span className="text-sm font-bold text-zinc-200">{stat.value}</span>
+                            </div>
+                        ))}
+                    </div>
+                </motion.div>
+            </section>
 
             <div className="flex flex-col gap-20">
                 {competenceGroups.map((group) => (

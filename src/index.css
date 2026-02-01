@@ -1,12 +1,16 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 @theme {
-  --color-primary: oklch(0.85 0.18 160); /* Vibrant Green */
-  --color-accent: oklch(0.75 0.25 250); /* Cyber Cyan */
-  --color-background: oklch(0.12 0 0); /* Pitch Black */
+  --color-primary: oklch(0.85 0.18 160);
+  /* Vibrant Green */
+  --color-accent: oklch(0.75 0.25 250);
+  /* Cyber Cyan */
+  --color-background: oklch(0.12 0 0);
+  /* Pitch Black */
   --color-surface: oklch(0.18 0 0);
   --color-glass: rgba(255, 255, 255, 0.03);
-  
+
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-display: 'Geist', 'Inter', system-ui, sans-serif;
 
@@ -19,7 +23,12 @@
     @apply bg-background text-zinc-100 antialiased font-sans;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-display tracking-tight;
   }
 }
@@ -66,9 +75,17 @@
 }
 
 @keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
-  100% { transform: translateY(0px); }
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
 }
 
 .animate-float {

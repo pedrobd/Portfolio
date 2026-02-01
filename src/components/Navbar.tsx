@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { Terminal, LayoutGrid, Zap, Mail, Github, Linkedin } from 'lucide-react';
+import { Terminal, LayoutGrid, Zap, Mail, Github, Linkedin, Activity } from 'lucide-react';
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 
@@ -12,6 +12,7 @@ const Navbar = () => {
         { name: 'Home', path: '/', icon: Terminal },
         { name: 'Templates', path: '/templates', icon: LayoutGrid },
         { name: 'Vibecoding', path: '/vibecoding', icon: Zap },
+        { name: 'Pulse', path: '/blog', icon: Activity },
         { name: 'Skills', path: '/competencies', icon: LayoutGrid },
         { name: 'Contact', path: '/contact', icon: Mail },
     ];

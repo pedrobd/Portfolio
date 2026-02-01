@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { Terminal, Zap, Cpu, GitBranch } from 'lucide-react';
 
-const experiments = [
+export const experiments = [
     {
         title: 'Reactive Shader Flux',
         desc: 'Real-time GLSL shader manipulation through React state hooks.',

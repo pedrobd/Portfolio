@@ -1,14 +1,14 @@
 import { motion } from 'framer-motion';
 import { ShoppingCart, Eye, Download } from 'lucide-react';
 
-const templates = [
+export const templates = [
     {
         id: 1,
         title: 'SYNTYX Spatial Studio',
         category: 'HTML / CSS / JS',
         price: 'Free',
         image: '/templates/template1/assets/operator.png',
-        badge: 'Grátis',
+        badge: 'Free',
         previewUrl: '/templates/template1/index.html',
         downloadUrl: '/templates/template1.zip'
     },
@@ -18,20 +18,22 @@ const templates = [
         category: 'Editorial SaaS',
         price: 'Free',
         image: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&q=80&w=800',
-        badge: 'Grátis',
+        badge: 'Free',
         previewUrl: '/templates/template2/index.html',
         downloadUrl: '/templates/template2.zip'
     },
     {
         id: 3,
-        title: 'Glassmorphism UI Pack',
-        category: 'Design System',
+        title: 'Nova Financial Ecosystem',
+        category: 'Next.js 15 / SaaS',
         price: 'Free',
-        image: 'https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=800',
-        badge: 'Grátis',
-        previewUrl: '#',
-        downloadUrl: '#'
+        image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800',
+        badge: 'Free',
+        previewUrl: '/templates/template3/index.html',
+        downloadUrl: '/templates/template3.zip'
     },
+
+
     {
         id: 4,
         title: 'Cyberpunk SaaS Landing',
@@ -48,7 +50,7 @@ const templates = [
         category: 'Contentful',
         price: 'Free',
         image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&q=80&w=800',
-        badge: 'Grátis',
+        badge: 'Free',
         previewUrl: '#',
         downloadUrl: '#'
     },
@@ -58,7 +60,7 @@ const templates = [
         category: 'Extension',
         price: 'Free',
         image: 'https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&q=80&w=800',
-        badge: 'Grátis',
+        badge: 'Free',
         previewUrl: '#',
         downloadUrl: '#'
     }
@@ -94,7 +96,7 @@ const Templates = () => {
                             <div className="absolute inset-0 bg-background/40 group-hover:bg-transparent transition-all duration-500" />
 
                             {/* Badge */}
-                            <div className={`absolute top-4 left-4 px-3 py-1 text-[10px] uppercase font-bold tracking-widest ${template.badge === 'Grátis' ? 'bg-primary text-background' : 'bg-accent text-white'
+                            <div className={`absolute top-4 left-4 px-3 py-1 text-[10px] uppercase font-bold tracking-widest ${template.badge === 'Free' ? 'bg-primary text-background' : 'bg-accent text-white'
                                 }`}>
                                 {template.badge}
                             </div>

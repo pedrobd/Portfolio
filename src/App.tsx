@@ -9,6 +9,8 @@ const Templates = React.lazy(() => import('./pages/Templates'));
 const Vibecoding = React.lazy(() => import('./pages/Vibecoding'));
 const Competencies = React.lazy(() => import('./pages/Competencies'));
 const Contact = React.lazy(() => import('./pages/Contact'));
+const Blog = React.lazy(() => import('./pages/Blog'));
+
 
 const PageTransition = ({ children }: { children: React.ReactNode }) => {
   const location = useLocation();
@@ -48,6 +50,9 @@ function App() {
                 <Route path="/vibecoding" element={<PageTransition><Vibecoding /></PageTransition>} />
                 <Route path="/competencies" element={<PageTransition><Competencies /></PageTransition>} />
                 <Route path="/contact" element={<PageTransition><Contact /></PageTransition>} />
+                <Route path="/blog" element={<PageTransition><Blog /></PageTransition>} />
+                <Route path="/blog/:slug" element={<PageTransition><Blog /></PageTransition>} />
+
               </Routes>
             </AnimatePresence>
           </Suspense>
